@@ -1,20 +1,25 @@
 # The random_word sub-module
+The random_word sub-module deals with getting random words for your python program. This sub-module includes three main functions:
+* **word()** - which returns a random English word.
+* **words_list()** - to which you pass a number as the parameter. This number specifies the amount of random English words the function will return in a list.
+* **starts_with()** - to which you pass a letter as the parameter. The function returns a random English word that starts with the letter.
+
 ## Table of contents
-* Import
-* word()
-* words_list()
-* starts_with()
+* [Import](#Import)
+* [word()](#word)
+* [words_list()](#words_list)
+* [starts_with()](#starts_with)
 
 
 ***
 ## Import
 To import random_word:
 ```python
-import wonderwords.random_word
+import wonderwords.getword.random_word
 ```
 Or
 ```Python
-from wonderwords import random_word
+from wonderwords.getword import random_word
 ```
 
 ***
