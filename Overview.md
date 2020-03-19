@@ -3,3 +3,4 @@ The main purpose of the wonderwords module is to give python developers an easy 
 
 If you want a more detailed and in-depth explanation of this package, we suggest you read the following pages:
 * [Home](home)
+* [Random Word submodule](Random-Word)
