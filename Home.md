@@ -7,3 +7,7 @@ So far this package features:
 * Random word that starts with a certain letter.
 
 If you find any bugs, **please let us know** and open up a new issue.
+
+***
+## Important pages
+* [Overview](Overview)
