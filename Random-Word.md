@@ -1,5 +1,5 @@
-# The random_word sub-module
-The random_word sub-module deals with getting random words for your python program. This sub-module includes three main functions:
+# The random_word class
+The random_word class deals with getting random words for your python program. This class includes three main functions:
 * **word()** - which returns a random English word.
 * **words_list()** - to which you pass a number as the parameter. This number specifies the amount of random English words the function will return in a list.
 * **starts_with()** - to which you pass a letter as the parameter. The function returns a random English word that starts with the letter.
