@@ -11,3 +11,4 @@ If you find any bugs, **please let us know** and open up a new issue.
 ***
 ## Important pages
 * [Overview](Overview)
+* [Random Word submodule](Random Word)
