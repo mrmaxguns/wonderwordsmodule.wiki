@@ -8,4 +8,5 @@ or
 from wonderwords import getword
 ```
 ## The classes of getword
-* 
+* [random_word](Random Word)
+* [random_sentence](Random Sentence)
