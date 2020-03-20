@@ -1,1 +1,81 @@
 # The random_word Sub-module
+The random_word sub-module exclusively deals with getting random English words and contains the random_word class which has 3 functions: word(), words_list() and starts_with(). This page explains all of the functions of the random_word sub_module as well as instructions on how to import it and tips for easier use.
+
+***
+## Table of contents
+* [Importing random_word](#Import)
+* [word()](#word)
+* [words_list()](#word_list)
+* [starts_with()](#starts_with)
+
+***
+## Import
+Before you use any of the functions in this sub-module, you must import it in the following way:
+```python
+from wonderwords import random_word
+```
+or alternatively:
+```python
+import wonderwords.random_word
+```
+If you get a ```ModuleNotFoundError```, that means you either didn't [install](Wonderwords-Documentation#installation) the wonderwords package or something went wrong on our side. If so, please let us know.
+
+***
+## word()
+The word() function is ideal for getting random words if you ever need them in a python program.
+### Syntax
+```python
+word()
+```
+### Parameters
+None
+### Returns
+A random english word
+### Example
+```python
+from wonderwords import random_word
+english_word = random_word.random_word()
+
+# Set variable a_random_word to a random English word:
+a_random_word = english_word.word()
+```
+
+***
+## words_list()
+The words_list() function returns a list of random words. You pass a parameter as the number of words the list should contain.
+### Syntax
+```python
+words_list(amount)
+```
+### Parameters
+**amount** - (required) to specify the amount of words the function returns in a list.
+### Returns
+A list of English words.
+### Example
+```python
+from wonderwords import random_word
+english_word = random_word.random_word()
+
+# Set variable six_random_words to a list of 6 random words:
+six_random_words = english_word.words_list(6)
+```
+
+***
+## starts_with()
+The function starts_with() returns a random word that starts with a certain letter passed as a parameter.
+### Syntax
+```python
+starts_with(letter)
+```
+### Parameters
+**letter** - (required) specifies the first letter of the random word the function returns
+### Returns
+A random English word that starts with a certain letter
+### Example
+```python
+from wonderwords import random_word
+english_word = random_word.random_word()
+
+# Set variable random_d_word to a random word that starts with d:
+random_d_word = english_word.starts_with('d')
+```
