@@ -1,0 +1,44 @@
+# Official Wonderwords documentation
+Welcome to the official wonderwords documentation. Here you will find an in-depth description of the wonderwords package and how to use it. **Our code is constantly changing so if you would like to suggest something or contribute, please let us know.** Wonderwords is a python package that is designed to give python programmers easy access to a large list of words and sentences for use in programs. Currently we only support only a couple functions but wonderwords is constantly improving. Below are the basic instructions for how to install and import this package.
+
+***
+## Table of Contents
+* [Requirements](#Requirements)
+* [Installation](#Installation)
+* [Importing Wonderwords](#Import)
+* [License](#License)
+
+
+***
+## Requirements
+Wonderwords requires:
+* At least python 3.6
+* The random package (usually installed with python)
+
+
+***
+## Installation
+**Please make sure you have met all of the requirements before installing the package**
+
+Since wonderwords is still experimental, you can only download this package from [Test Pypi](https://test.pypi.org). 
+
+All the installation files can be found at https://test.pypi.org/wonderwords-mrmaxguns/.
+
+To install from the command line, use pip:
+```
+pip install -i https://test.pypi.org/simple/ wonderwords-mrmaxguns
+```
+Please contact @mrmaxguns if you have trouble installing wonderwords.
+
+***
+## Import
+Please make sure you have installed wonderwords before importing it. To import wonderwords, use the following syntax:
+```python
+import wonderwords
+```
+If an error occurs make sure you have installed wonderwords and that you do not have a python program also called wonderwords in the working directory.
+
+***
+## License
+Wonderwords is an open-source project. Wonderwords uses the [MIT license](https://choosealicense.com/licenses/mit/). Feel free to fork this project and we appreciate collaboration.
+
