@@ -5,7 +5,7 @@ The random_word sub-module exclusively deals with getting random English words a
 ## Table of contents
 * [Importing random_word](#Import)
 * [word()](#word)
-* [words_list()](#word_list)
+* [words_list()](#words_list)
 * [starts_with()](#starts_with)
 
 ***
