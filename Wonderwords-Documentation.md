@@ -50,4 +50,7 @@ If you want to contribute to this project, please contact @mrmaxguns (https://ww
 
 ***
 ## Documentation
+To find a full documentation of all the functions and sub-modules in this package, we suggest you read the following pages. Keep in mind that wonderwords is still highly experimental and has not yet been released:
 
+**Important Pages**
+* [random_word() submodule](random_word)
