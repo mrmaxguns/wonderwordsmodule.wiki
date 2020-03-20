@@ -7,6 +7,8 @@ Welcome to the official wonderwords documentation. Here you will find an in-dept
 * [Installation](#Installation)
 * [Importing Wonderwords](#Import)
 * [License](#License)
+* [Contribution](#Contribution)
+* [Usage documentation and sub-modules](#Documentation)
 
 
 ***
@@ -41,4 +43,11 @@ If an error occurs make sure you have installed wonderwords and that you do not 
 ***
 ## License
 Wonderwords is an open-source project. Wonderwords uses the [MIT license](https://choosealicense.com/licenses/mit/). Feel free to fork this project and we appreciate collaboration.
+
+***
+## Contribution
+If you want to contribute to this project, please contact @mrmaxguns (https://www.github.com/mrmaxguns). If you have any ideas or problems, we suggest you open an issue or contact us. We value support from the community, so please speak up.
+
+***
+## Documentation
 
