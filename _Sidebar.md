@@ -1,6 +1,6 @@
 ### Currently Working On:
-[Issue #2](https://github.com/mrmaxguns/wonderwordsmodule/issues/2)
-> When trying to install the package from TestPyPi, python gives a ModuleNotFoundError when importing the package.
+[Issue #3](https://github.com/mrmaxguns/wonderwordsmodule/issues/3)
+> After importing the package and using random_word() python gives a FileNotFoundError
 
 
 If you find an issue, please let us know.
