@@ -1,6 +1,5 @@
 ### Currently Working On:
-[Issue #3](https://github.com/mrmaxguns/wonderwordsmodule/issues/3)
-> After importing the package and using random_word() python gives a FileNotFoundError
+Sorting the files and uploading this package to pypi.
 
 
 If you find an issue, please let us know.
