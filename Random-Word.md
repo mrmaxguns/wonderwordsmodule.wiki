@@ -25,19 +25,19 @@ If you get a ```ModuleNotFoundError```, that means you either didn't [install](W
 The word() function is ideal for getting random words if you ever need them in a python program.
 ### Syntax
 ```python
-word()
+word(*include_parts_of_speech)
 ```
 ### Parameters
-None
+**include_parts_of_speech** - (optional) to specify which parts of speech to include (noun, adjective, verb). If more than one, separate with a comma
 ### Returns
-A random english word
+A random English word
 ### Example
 ```python
 from wonderwords import random_word
 english_word = random_word.random_word()
 
-# Set variable a_random_word to a random English word:
-a_random_word = english_word.word()
+# Set variable a_random_word to a random English noun or verb:
+a_random_word = english_word.word('noun, verb')
 ```
 
 ***
@@ -45,10 +45,11 @@ a_random_word = english_word.word()
 The words_list() function returns a list of random words. You pass a parameter as the number of words the list should contain.
 ### Syntax
 ```python
-words_list(amount)
+words_list(amountamount, *include_parts_of_speech)
 ```
 ### Parameters
 **amount** - (required) to specify the amount of words the function returns in a list.
+**include_parts_of_speech** - (optional) to specify the part of speech (noun, verb, adjective). If more than one, separate with a comma
 ### Returns
 A list of English words.
 ### Example
@@ -56,8 +57,8 @@ A list of English words.
 from wonderwords import random_word
 english_word = random_word.random_word()
 
-# Set variable six_random_words to a list of 6 random words:
-six_random_words = english_word.words_list(6)
+# Set variable six_random_words to a list of 6 random adjectives:
+six_random_words = english_word.words_list(6, 'adjective')
 ```
 
 ***
@@ -65,10 +66,11 @@ six_random_words = english_word.words_list(6)
 The function starts_with() returns a random word that starts with a certain letter passed as a parameter.
 ### Syntax
 ```python
-starts_with(letter)
+starts_with(letter, *include_parts_of_speech)
 ```
 ### Parameters
 **letter** - (required) specifies the first letter of the random word the function returns
+**include_parts_of_speech** - (optional) specifies the part of speech of the random word (noun, verb, adjective). If multiple, separate with commas.
 ### Returns
 A random English word that starts with a certain letter
 ### Example
@@ -76,6 +78,6 @@ A random English word that starts with a certain letter
 from wonderwords import random_word
 english_word = random_word.random_word()
 
-# Set variable random_d_word to a random word that starts with d:
-random_d_word = english_word.starts_with('d')
+# Set variable random_d_word to a random noun or adjective that starts with d:
+random_d_word = english_word.starts_with('d', 'noun, adjective')
 ```
