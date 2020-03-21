@@ -15,8 +15,8 @@ Welcome to the official wonderwords documentation. Here you will find an in-dept
 ## Requirements
 Wonderwords requires:
 * At least python 3.6
-* The random package (usually installed with python)
-* The importlib_resources package
+* The [random](https://docs.python.org/3/library/random.html) package (usually installed with python)
+* [importlib_resources](https://pypi.org/project/importlib-resources/) **OR** [importlib.resources](https://pypi.org/project/importlib/)
 
 
 ***
