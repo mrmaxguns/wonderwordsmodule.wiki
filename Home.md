@@ -1,5 +1,5 @@
 # Welcome to the wonderwords module wiki!
-This wiki explains the wonderwords package in detail. Currently, this package **is currently highly experimental** and is not ready to be used.
+This wiki explains the wonderwords package in detail. The latest version of wonderwords is [v1.0.0](https://github.com/mrmaxguns/wonderwordsmodule/releases/tag/v1.0.0)
 
 So far this package features:
 * A random word generation feature
