@@ -7,6 +7,7 @@ The random_sentence sub-module is the newest module and so far only has one func
 * [bare_bone_sentence()](#bare_bone_sentence)
 * [simple_sentence()](#simple_sentence)
 * [bare_bone_with_adjective()](#bare_bone_with_adjective)
+* [sentence()](#sentence)
 
 ***
 ## Import
