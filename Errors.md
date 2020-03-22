@@ -95,5 +95,7 @@ w.word()
 1. Make sure you are installing the latest version with python 3:
 
 ```pip3 install -i https://test.pypi.org/simple/ wonderwords-mrmaxguns==1.0.3```
+
 2. Make sure you are correctly importing and using the module (see the documentation)
+
 3. Contact us: [@mrmaxguns](https://github.com/mrmaxguns), if the error persists
