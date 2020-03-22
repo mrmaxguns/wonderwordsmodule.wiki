@@ -9,6 +9,7 @@ Welcome to the official wonderwords documentation. Here you will find an in-dept
 * [License](#License)
 * [Contribution](#Contribution)
 * [Usage documentation and sub-modules](#Documentation)
+* [Errors](#Errors)
 
 
 ***
@@ -56,3 +57,8 @@ To find a full documentation of all the functions and sub-modules in this packag
 **Important Pages**
 * [random_word submodule](Random-word)
 * [random_sentence submodule](Random-sentence)
+
+***
+## Errors
+We have a full explanation of the most common errors in our [errors](Errors) page.
+If you cannot find any help there, please contact [@mrmaxguns](https://github.com/mrmaxguns).
