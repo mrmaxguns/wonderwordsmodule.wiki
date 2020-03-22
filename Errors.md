@@ -2,13 +2,16 @@
 Here you can find the most common errors when installing and using the wonderwords module.
 
 ## Table of contents
-* [Could not find a version that satisfies the requirement wonderwords-mrmaxguns](#Could-not-find-a-version-that satisfies-the-requirement-wonderwords-mrmaxguns)
+* [Could not find a version that satisfies the requirement wonderwords-mrmaxguns](#could-not-find-a-version-that-satisfies-the-requirement-wonderwords-mrmaxguns)
+* [Requirement already satisfied wonderwords-mrmaxguns in ...](#requirement-already-satisfied-wonderwords-mrmaxguns)
 
 ***
 ## Could not find a version that satisfies the requirement wonderwords-mrmaxguns
+
 ### Error message:
+If you get an error similar to this one:
 ```
-pip install -i https://test.pypi.org/simple/ wonderwords-mrmaxguns
+$ pip install -i https://test.pypi.org/simple/ wonderwords-mrmaxguns
 Collecting wonderwords-mrmaxguns
   Cache entry deserialization failed, entry ignored
   Could not find a version that satisfies the requirement wonderwords-mrmaxguns (from versions: )
@@ -23,4 +26,40 @@ No matching distribution found for wonderwords-mrmaxguns
 
 ```pip3 install -i https://test.pypi.org/simple/ wonderwords-mrmaxguns```
 
+3. Contact us: [@mrmaxguns](https://github.com/mrmaxguns), if the error persists
+
+***
+## Requirement already satisfied: wonderwords-mrmaxguns
+
+### Error message
+If the last line of the shell looks similar to this:
+```
+Requirement already satisfied: wonderwords-mrmaxguns in /home/maxim/.local/lib/python3.6/site-packages (1.0.3)
+```
+
+### Solution
+1. Look at the last number (the version number). If the version number is ```1.0.3``` you already have the latest version installed, and you are done. Otherwise, proceed to step 2.
+2. If the version is less than ```1.0.3``` you can install the latest version in the following way:
+
+```pip install -i https://test.pypi.org/simple/ wonderwords-mrmaxguns==1.0.3```
+
+3. Contact us: [@mrmaxguns](https://github.com/mrmaxguns), if the error persists
+
+***
+## ModuleNotFoundError: No module named 'wonderwords'
+
+### Error message
+If the error in your python interpreter looks like this:
+```
+Traceback (most recent call last):
+  File "<pyshell#0>", line 1, in <module>
+    import wonderwords
+ModuleNotFoundError: No module named 'wonderwords'
+```
+
+### Solution
+1. Make sure you imported it correctly:
+```import wonderwords``` or ```from wonderwords import random_word``` or ```import wonderwords.random_word```
+2. Make sure you installed the latest version of wonderwords:
+```pip install -i https://test.pypi.org/simple/ wonderwords-mrmaxguns==1.0.3```
 3. Contact us: [@mrmaxguns](https://github.com/mrmaxguns), if the error persists
