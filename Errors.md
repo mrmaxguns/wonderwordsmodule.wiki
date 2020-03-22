@@ -4,6 +4,7 @@ Here you can find the most common errors when installing and using the wonderwor
 ## Table of contents
 * [Could not find a version that satisfies the requirement wonderwords-mrmaxguns](#could-not-find-a-version-that-satisfies-the-requirement-wonderwords-mrmaxguns)
 * [Requirement already satisfied wonderwords-mrmaxguns in ...](#requirement-already-satisfied-wonderwords-mrmaxguns)
+* [ModuleNotFoundError: No module named 'wonderwords'](#modulenotfounderror-no-module-named-wonderwords)
 
 ***
 ## Could not find a version that satisfies the requirement wonderwords-mrmaxguns
