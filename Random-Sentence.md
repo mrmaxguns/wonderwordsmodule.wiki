@@ -96,6 +96,6 @@ Returns a sentence with noun, verb, adjective and direct object
 from wonderwords import random_sentence
 english_sentence = random_sentence.random_sentence()
 
-# Set variable random_sentence to a randomly generated sentence
-random_sentence = english_sentence.sentence()
+# Set variable my_random_sentence to a randomly generated sentence
+my_random_sentence = english_sentence.sentence()
 ```
