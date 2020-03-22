@@ -5,6 +5,7 @@ Here you can find the most common errors when installing and using the wonderwor
 * [Could not find a version that satisfies the requirement wonderwords-mrmaxguns](#could-not-find-a-version-that-satisfies-the-requirement-wonderwords-mrmaxguns)
 * [Requirement already satisfied wonderwords-mrmaxguns in ...](#requirement-already-satisfied-wonderwords-mrmaxguns)
 * [ModuleNotFoundError: No module named 'wonderwords'](#modulenotfounderror-no-module-named-wonderwords)
+* [Other errors](#other-errors)
 
 ***
 ## Could not find a version that satisfies the requirement wonderwords-mrmaxguns
@@ -51,7 +52,7 @@ Requirement already satisfied: wonderwords-mrmaxguns in /home/maxim/.local/lib/p
 
 ### Error message
 If the error in your python interpreter looks like this:
-```
+```python
 Traceback (most recent call last):
   File "<pyshell#0>", line 1, in <module>
     import wonderwords
@@ -63,4 +64,36 @@ ModuleNotFoundError: No module named 'wonderwords'
 ```import wonderwords``` or ```from wonderwords import random_word``` or ```import wonderwords.random_word```
 2. Make sure you installed the latest version of wonderwords:
 ```pip install -i https://test.pypi.org/simple/ wonderwords-mrmaxguns==1.0.3```
+3. Contact us: [@mrmaxguns](https://github.com/mrmaxguns), if the error persists
+
+## AttributeError: module 'wonderwords.random_word' has no attribute ...
+
+### Error message:
+If your error message is similar to this:
+```python
+Traceback (most recent call last):
+  File "<pyshell#2>", line 1, in <module>
+    random_word.word()
+AttributeError: module 'wonderwords.random_word' has no attribute 'word'
+```
+
+### Solution
+1. Make sure you created an object using the class. For example:
+```python
+from wonderwords import random_word
+
+# Create an object called w:
+w = random_word.random_word()
+
+# Create a random word:
+w.word()
+```
+3. Contact us: [@mrmaxguns](https://github.com/mrmaxguns), if the error persists
+
+
+### Other errors
+1. Make sure you are installing the latest version with python 3:
+
+```pip3 install -i https://test.pypi.org/simple/ wonderwords-mrmaxguns==1.0.3```
+2. Make sure you are correctly importing and using the module (see the documentation)
 3. Contact us: [@mrmaxguns](https://github.com/mrmaxguns), if the error persists
