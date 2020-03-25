@@ -1,6 +1,8 @@
 # Official Wonderwords documentation
 Welcome to the official wonderwords documentation. Here you will find an in-depth description of the wonderwords package and how to use it. **Our code is constantly changing so if you would like to suggest something or contribute, please let us know.** Wonderwords is a python package that is designed to give python programmers easy access to a large list of words and sentences for use in programs. Currently we only support only a couple functions but wonderwords is constantly improving. Below are the basic instructions for how to install and import this package.
 
+PyPI: https://pypi.org/project/wonderwords/
+
 ***
 ## Table of Contents
 * [Requirements](#Requirements)
@@ -24,13 +26,11 @@ Wonderwords requires:
 ## Installation
 **Please make sure you have met all of the requirements before installing the package**
 
-Since wonderwords is still experimental, you can only download this package from [Test Pypi](https://test.pypi.org). 
-
-All the installation files can be found at https://test.pypi.org/wonderwords-mrmaxguns/.
+All the installation files can be found at https://pypi.org/project/wonderwords/.
 
 To install from the command line, use pip:
 ```
-pip install -i https://test.pypi.org/simple/ wonderwords-mrmaxguns
+pip install wonderwords
 ```
 Please contact @mrmaxguns if you have trouble installing wonderwords.
 
@@ -52,7 +52,7 @@ If you want to contribute to this project, please contact @mrmaxguns (https://ww
 
 ***
 ## Documentation
-To find a full documentation of all the functions and sub-modules in this package, we suggest you read the following pages. Keep in mind that wonderwords is still highly experimental and has not yet been released:
+To find a full documentation of all the functions and sub-modules in this package, we suggest you read the following pages:
 
 **Important Pages**
 * [random_word submodule](Random-word)
