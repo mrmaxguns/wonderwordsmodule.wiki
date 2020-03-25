@@ -1,6 +1,8 @@
 # The random_word Sub-module
 The random_word sub-module exclusively deals with getting random English words and contains the random_word class which has 3 functions: word(), words_list() and starts_with(). This page explains all of the functions of the random_word sub_module as well as instructions on how to import it and tips for easier use.
 
+**an asterisk is used to denote optional parameters (*)**
+
 ***
 ## Table of contents
 * [Importing random_word](#Import)
@@ -25,10 +27,14 @@ If you get a ```ModuleNotFoundError```, that means you either didn't [install](W
 The word() function is ideal for getting random words if you ever need them in a python program.
 ### Syntax
 ```python
-word(*include_parts_of_speech)
+word(*include_parts_of_speech, *word_min_length, *word_max_length)
 ```
 ### Parameters
-**include_parts_of_speech** - (optional) to specify which parts of speech to include (noun, adjective, verb). If more than one, separate with a comma
+**include_parts_of_speech** - (optional) **str**: to specify which parts of speech to include (noun, adjective, verb). If more than one, separate with a comma
+
+**word_min_length** - (optional) **int**: to specify the minimum amount of characters in the word
+
+**word_max_length** - (optional) **int**: to specify the maximum amount of characters in the word
 ### Returns
 A random English word
 ### Example
@@ -45,11 +51,16 @@ a_random_word = english_word.word('noun, verb')
 The words_list() function returns a list of random words. You pass a parameter as the number of words the list should contain.
 ### Syntax
 ```python
-words_list(amountamount, *include_parts_of_speech)
+words_list(amountamount, *include_parts_of_speech, *word_min_length, *word_max_length)
 ```
 ### Parameters
-**amount** - (required) to specify the amount of words the function returns in a list.
-**include_parts_of_speech** - (optional) to specify the part of speech (noun, verb, adjective). If more than one, separate with a comma
+**amount** - (required) **int**: to specify the amount of words the function returns in a list.
+
+**include_parts_of_speech** - (optional) **str**: to specify the part of speech (noun, verb, adjective). If more than one, separate with a comma
+
+**word_min_length** - (optional) **int**: to specify the minimum amount of characters in the word
+
+**word_max_length** - (optional) **int**: to specify the maximum amount of characters in the word
 ### Returns
 A list of English words.
 ### Example
@@ -66,11 +77,16 @@ six_random_words = english_word.words_list(6, 'adjective')
 The function starts_with() returns a random word that starts with a certain letter passed as a parameter.
 ### Syntax
 ```python
-starts_with(letter, *include_parts_of_speech)
+starts_with(letter, *include_parts_of_speech, *word_min_length, *word_max_length)
 ```
 ### Parameters
-**letter** - (required) specifies the first letter of the random word the function returns
-**include_parts_of_speech** - (optional) specifies the part of speech of the random word (noun, verb, adjective). If multiple, separate with commas.
+**letter** - (required) **int**: specifies the first letter of the random word the function returns
+
+**include_parts_of_speech** - (optional) **str**: specifies the part of speech of the random word (noun, verb, adjective). If multiple, separate with commas.
+
+**word_min_length** - (optional) **int**: to specify the minimum amount of characters in the word
+
+**word_max_length** - (optional) **int**: to specify the maximum amount of characters in the word
 ### Returns
 A random English word that starts with a certain letter
 ### Example
