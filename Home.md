@@ -1,11 +1,15 @@
 # Welcome to the wonderwords module wiki!
-This wiki explains the wonderwords package in detail. The latest version of wonderwords is [v1.0.0](https://github.com/mrmaxguns/wonderwordsmodule/releases/tag/v1.0.0)
+This wiki explains the wonderwords package in detail. The latest version of wonderwords is [v1.0.6](https://pypi.org/project/wonderwords/)
 
 So far this package features:
 * A random word generation feature
 * Random list of words generation
 * Random word that starts with a certain letter.
 * Random bare-bone sentence generation
+* More random sentence generation features
+
+Our pypi page:
+https://pypi.org/project/wonderwords/
 
 If you find any bugs, **please let us know** and open up a new issue. The link to the official documentation is below.
 
