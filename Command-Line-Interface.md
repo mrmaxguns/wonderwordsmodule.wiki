@@ -1,7 +1,11 @@
 # Command Line Interface
 Wonderwords has a command line interface that comes from installing it through PyPI where you can easily generate random words and sentences from the terminal.
 
-Basic Usage:
+## Table of contents
+* [Basic usage](Basic-usage)
+* 
+
+## Basic Usage
 ```
 usage: wonderwords [-h] [-n] [-v] [-a] [-min MIN] [-max MAX] [-amount AMOUNT]
                    [-sep SEP] [-s] [-sw SW] [-stype STYPE]
