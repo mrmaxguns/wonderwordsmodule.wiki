@@ -59,6 +59,7 @@ To find a full documentation of all the functions and sub-modules in this packag
 **Important Pages**
 * [random_word submodule](Random-word)
 * [random_sentence submodule](Random-sentence)
+* [Command Line Interface](Command-line-interface)
 
 ***
 ## Errors
