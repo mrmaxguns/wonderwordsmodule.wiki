@@ -1,6 +1,8 @@
 # Official Wonderwords documentation
 Welcome to the official wonderwords documentation. Here you will find an in-depth description of the wonderwords package and how to use it. **Our code is constantly changing so if you would like to suggest something or contribute, please let us know.** Wonderwords is a python package that is designed to give python programmers easy access to a large list of words and sentences for use in programs. Currently we only support only a couple functions but wonderwords is constantly improving. Below are the basic instructions for how to install and import this package.
 
+Wonderwords comes in two main parts: the command line interface and the python API. Both are installed together through pip.
+
 PyPI: https://pypi.org/project/wonderwords/
 
 ***
