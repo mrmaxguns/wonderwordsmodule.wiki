@@ -10,6 +10,7 @@ Wonderwords has a command line interface that comes from installing it through P
     * [Optional arguments for `rs` mode](#Optional-arguments-for-rs-mode)
 
 
+***
 ## Basic Usage
 ```
 usage: wonderwords [-h] [-n] [-v] [-a] [-min MIN] [-max MAX] [-amount AMOUNT]
@@ -17,6 +18,7 @@ usage: wonderwords [-h] [-n] [-v] [-a] [-min MIN] [-max MAX] [-amount AMOUNT]
                    mode
 ```
 
+***
 ## Positional arguments
 To user wonderwords you first specify the positional argument `mode`. There are three options:
 * **rw**: to generate random words
@@ -29,8 +31,10 @@ $ wonderwords rw
 unarmed
 ```
 
+***
 ## Optional arguments
 Here are optional arguments you can add to enhance the generation of random words, lists and sentences:
+
 ### Optional arguments for rw mode
 If none of the optional arguments for this mode are specified, using the mode will generate a random word from a list of nouns, verbs and adjectives. The arguments below can enhance the generation of the word. For example:
 
