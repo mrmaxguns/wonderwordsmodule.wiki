@@ -3,6 +3,12 @@ Wonderwords has a command line interface that comes from installing it through P
 
 ## Table of contents
 * [Basic usage](#Basic-usage)
+* [Positional arguments](#Positional-arguments)
+* [Optional arguments](#Optional-arguments)
+    * [Optional arguments for `rw` mode](#Optional-arguments-for-rw-mode)
+    * [Optional arguments for `rl` mode](#Optional-arguments-for-rl-mode)
+    * [Optional arguments for `rs` mode](#Optional-arguments-for-rs-mode)
+
 
 ## Basic Usage
 ```
@@ -25,7 +31,7 @@ unarmed
 
 ## Optional arguments
 Here are optional arguments you can add to enhance the generation of random words, lists and sentences:
-### Optional arguments for rw mode:
+### Optional arguments for rw mode
 If none of the optional arguments for this mode are specified, using the mode will generate a random word from a list of nouns, verbs and adjectives. The arguments below can enhance the generation of the word. For example:
 
 Generate a noun or verb with a minimum length of four chatacters and a maximum length of ten characters.
