@@ -2,22 +2,22 @@
 Here you can find the most common errors when installing and using the wonderwords module.
 
 ## Table of contents
-* [Could not find a version that satisfies the requirement wonderwords-mrmaxguns](#could-not-find-a-version-that-satisfies-the-requirement-wonderwords-mrmaxguns)
-* [Requirement already satisfied wonderwords-mrmaxguns in ...](#requirement-already-satisfied-wonderwords-mrmaxguns)
+* [Could not find a version that satisfies the requirement wonderwords](#could-not-find-a-version-that-satisfies-the-requirement-wonderwords)
+* [Requirement already satisfied wonderwords in ...](#requirement-already-satisfied-wonderwords)
 * [ModuleNotFoundError: No module named 'wonderwords'](#modulenotfounderror-no-module-named-wonderwords)
 * [Other errors](#other-errors)
 
 ***
-## Could not find a version that satisfies the requirement wonderwords-mrmaxguns
+## Could not find a version that satisfies the requirement wonderwords
 
 ### Error message:
 If you get an error similar to this one:
 ```
 $ pip install wonderwords
-Collecting wonderwords-mrmaxguns
+Collecting wonderwords
   Cache entry deserialization failed, entry ignored
-  Could not find a version that satisfies the requirement wonderwords-mrmaxguns (from versions: )
-No matching distribution found for wonderwords-mrmaxguns
+  Could not find a version that satisfies the requirement wonderwords (from versions: )
+No matching distribution found for wonderwords
 ```
 ### Solution
 1. Make sure you have met all of the requirements:
@@ -25,17 +25,17 @@ No matching distribution found for wonderwords-mrmaxguns
     * importlib_resources OR importlib.resources (check README.md)
 2. Make sure you are installing this with python 3. If your default version isn't python 3, try installing with this command:
 
-```pip3 install -i https://test.pypi.org/simple/ wonderwords-mrmaxguns```
+```pip3 install wonderwords```
 
 3. Contact us: [@mrmaxguns](https://github.com/mrmaxguns), if the error persists
 
 ***
-## Requirement already satisfied: wonderwords-mrmaxguns
+## Requirement already satisfied: wonderwords
 
 ### Error message
 If the last line of the shell looks similar to this:
 ```
-Requirement already satisfied: wonderwords-mrmaxguns in /home/maxim/.local/lib/python3.6/site-packages (1.1.9)
+Requirement already satisfied: wonderwords in /home/maxim/.local/lib/python3.6/site-packages (1.1.9)
 ```
 
 ### Solution
@@ -93,7 +93,7 @@ w.word()
 ### Other errors
 1. Make sure you are installing the latest version with python 3:
 
-```pip3 install -i https://test.pypi.org/simple/ wonderwords-mrmaxguns==1.1.9```
+```pip3 install wonderwords==1.1.9```
 
 2. Make sure you are correctly importing and using the module (see the documentation)
 
