@@ -35,14 +35,14 @@ No matching distribution found for wonderwords-mrmaxguns
 ### Error message
 If the last line of the shell looks similar to this:
 ```
-Requirement already satisfied: wonderwords-mrmaxguns in /home/maxim/.local/lib/python3.6/site-packages (1.0.3)
+Requirement already satisfied: wonderwords-mrmaxguns in /home/maxim/.local/lib/python3.6/site-packages (1.1.9)
 ```
 
 ### Solution
-1. Look at the last number (the version number). If the version number is ```1.0.3``` you already have the latest version installed, and you are done. Otherwise, proceed to step 2.
-2. If the version is less than ```1.0.3``` you can install the latest version in the following way:
+1. Look at the last number (the version number). If the version number is ```1.1.9``` you already have the latest version installed, and you are done. Otherwise, proceed to step 2.
+2. If the version is less than ```1.1.9``` you can install the latest version in the following way:
 
-```pip install -i https://test.pypi.org/simple/ wonderwords-mrmaxguns==1.0.3```
+```pip install -i https://test.pypi.org/simple/ wonderwords-mrmaxguns==1.1.9```
 
 3. Contact us: [@mrmaxguns](https://github.com/mrmaxguns), if the error persists
 
@@ -62,7 +62,7 @@ ModuleNotFoundError: No module named 'wonderwords'
 1. Make sure you imported it correctly:
 ```import wonderwords``` or ```from wonderwords import random_word``` or ```import wonderwords.random_word```
 2. Make sure you installed the latest version of wonderwords:
-```pip install -i https://test.pypi.org/simple/ wonderwords-mrmaxguns==1.0.3```
+```pip install -i https://test.pypi.org/simple/ wonderwords-mrmaxguns==1.1.9```
 3. Contact us: [@mrmaxguns](https://github.com/mrmaxguns), if the error persists
 
 ## AttributeError: module 'wonderwords.random_word' has no attribute ...
@@ -93,7 +93,7 @@ w.word()
 ### Other errors
 1. Make sure you are installing the latest version with python 3:
 
-```pip3 install -i https://test.pypi.org/simple/ wonderwords-mrmaxguns==1.0.3```
+```pip3 install -i https://test.pypi.org/simple/ wonderwords-mrmaxguns==1.1.9```
 
 2. Make sure you are correctly importing and using the module (see the documentation)
 
