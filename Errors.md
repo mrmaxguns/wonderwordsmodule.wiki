@@ -22,7 +22,6 @@ No matching distribution found for wonderwords-mrmaxguns
 ### Solution
 1. Make sure you have met all of the requirements:
     * At least python 3.6
-    * The random module (usually in the python standard library)
     * importlib_resources OR importlib.resources (check README.md)
 2. Make sure you are installing this with python 3. If your default version isn't python 3, try installing with this command:
 
