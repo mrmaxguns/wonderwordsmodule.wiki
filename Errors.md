@@ -13,7 +13,7 @@ Here you can find the most common errors when installing and using the wonderwor
 ### Error message:
 If you get an error similar to this one:
 ```
-$ pip install -i https://test.pypi.org/simple/ wonderwords-mrmaxguns
+$ pip install wonderwords
 Collecting wonderwords-mrmaxguns
   Cache entry deserialization failed, entry ignored
   Could not find a version that satisfies the requirement wonderwords-mrmaxguns (from versions: )
@@ -42,7 +42,7 @@ Requirement already satisfied: wonderwords-mrmaxguns in /home/maxim/.local/lib/p
 1. Look at the last number (the version number). If the version number is ```1.1.9``` you already have the latest version installed, and you are done. Otherwise, proceed to step 2.
 2. If the version is less than ```1.1.9``` you can install the latest version in the following way:
 
-```pip install -i https://test.pypi.org/simple/ wonderwords-mrmaxguns==1.1.9```
+```pip install wonderwords==1.1.9```
 
 3. Contact us: [@mrmaxguns](https://github.com/mrmaxguns), if the error persists
 
@@ -62,7 +62,7 @@ ModuleNotFoundError: No module named 'wonderwords'
 1. Make sure you imported it correctly:
 ```import wonderwords``` or ```from wonderwords import random_word``` or ```import wonderwords.random_word```
 2. Make sure you installed the latest version of wonderwords:
-```pip install -i https://test.pypi.org/simple/ wonderwords-mrmaxguns==1.1.9```
+```pip install wonderwords==1.1.9```
 3. Contact us: [@mrmaxguns](https://github.com/mrmaxguns), if the error persists
 
 ## AttributeError: module 'wonderwords.random_word' has no attribute ...
