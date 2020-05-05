@@ -1,5 +1,5 @@
 # Welcome to the wonderwords module wiki!
-This wiki explains the wonderwords package in detail. The latest version of wonderwords is [v1.0.6](https://pypi.org/project/wonderwords/)
+This wiki explains the wonderwords package in detail. The latest version of wonderwords is [v1.1.9](https://pypi.org/project/wonderwords/)
 
 So far this package features:
 * A random word generation feature
