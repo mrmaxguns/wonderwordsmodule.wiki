@@ -35,7 +35,7 @@ No matching distribution found for wonderwords
 ### Error message
 If the last line of the shell looks similar to this:
 ```
-Requirement already satisfied: wonderwords in /home/maxim/.local/lib/python3.6/site-packages (1.1.9)
+Requirement already satisfied: wonderwords in /home/maxim/.local/lib/python3.6/site-packages (1.1.X)
 ```
 
 ### Solution
