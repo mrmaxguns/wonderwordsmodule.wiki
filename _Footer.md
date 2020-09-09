@@ -1,2 +1,2 @@
 [Back home](Home) | [Documentation](Wonderwords-Documentation)
-_If you find a bug or have a suggestion, please let us know._
+> :warning: This documentation will no longer be updated, as Wonderwords version 2 is coming out soon. You can find documentation for the alpha release at https://wonderwords.readthedocs.io
