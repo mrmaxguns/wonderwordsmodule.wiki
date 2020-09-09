@@ -1,2 +1,1 @@
-### Currently Working On:
-Sorting the files and working on new awesome features for wonderwords
+> :warning: This documentation will no longer be updated, as Wonderwords version 2 is coming out soon. You can find documentation for the alpha release at https://wonderwords.readthedocs.io
