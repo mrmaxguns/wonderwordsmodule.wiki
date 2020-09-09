@@ -1,3 +1,5 @@
+> :warning: This documentation will no longer be updated, as Wonderwords version 2 is coming out soon. You can find documentation for the alpha release at https://wonderwords.readthedocs.io
+
 # Official Wonderwords documentation
 Welcome to the official wonderwords documentation. Here you will find an in-depth description of the wonderwords package and how to use it. **Our code is constantly changing so if you would like to suggest something or contribute, please let us know.** Wonderwords is a python package that is designed to give python programmers easy access to a large list of words and sentences for use in programs. Currently we only support only a couple functions but wonderwords is constantly improving. Below are the basic instructions for how to install and import this package.
 
