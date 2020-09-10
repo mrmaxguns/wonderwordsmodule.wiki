@@ -1,1 +1,1 @@
-> :warning: This documentation will no longer be updated, as Wonderwords version 2 is coming out soon. You can find documentation for the alpha release at https://wonderwords.readthedocs.io
+> :warning: This documentation will no longer be updated, as Wonderwords version 2 is now out. You can find the new documentation at https://wonderwords.readthedocs.io
